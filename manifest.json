@@ -1,9 +1,9 @@
 {
-  "id": "obsidian-plus",
-  "name": "Obsidian Plus",
-  "version": "1.2.0",
+  "id": "notes-plus",
+  "name": "Notes+",
+  "version": "1.2.1",
   "minAppVersion": "1.4.0",
-  "description": "Keeps pasted images (e.g. LibreOffice /tmp files) in a sibling images folder, in notes and canvases, and offers to delete images left unused when something is deleted, and makes Copy image work.",
+  "description": "Keeps pasted images (e.g. LibreOffice /tmp files) in a sibling images folder, in notes and canvases, offers to delete images left unused, and makes Copy image work.",
   "author": "craftpip",
   "authorUrl": "https://github.com/craftpip",
   "isDesktopOnly": true

@@ -34,7 +34,7 @@ class DeleteImagesModal extends Modal {
   onClose() { this.contentEl.empty(); this.onDone(this.choice); }
 }
 
-module.exports = class ObsidianPlus extends Plugin {
+module.exports = class NotesPlus extends Plugin {
   async onload() {
     this.copied = new Map();   // source fs path -> Promise<TFile|null>
     this.busy = new Set();
@@ -161,7 +161,7 @@ module.exports = class ObsidianPlus extends Plugin {
         if (v && v.file && v.canvas) await this.fixCanvas(v.canvas, v.file.path);
       }
     } catch (e) {
-      console.error("obsidian-plus canvas", e);
+      console.error("notes-plus canvas", e);
     } finally {
       this.canvasBusy = false;
     }
@@ -330,7 +330,7 @@ module.exports = class ObsidianPlus extends Plugin {
         return;
       } catch (e) { errors.push("electron: " + e); }
     }
-    console.error("obsidian-plus copy image", file.path, errors);
+    console.error("notes-plus copy image", file.path, errors);
     new Notice("Copy image failed: " + errors.join(" | "), 15000);
   }
 };

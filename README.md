@@ -1,8 +1,8 @@
-# Obsidian Plus
+# Notes+
 
-An Obsidian plugin that makes pasted images stay put, in notes and on canvases.
+Notes+ is an Obsidian plugin that adds small fixes and extras. Today it makes pasted images stay put, in notes and on canvases.
 
-Pasting from LibreOffice (and some other apps) leaves image links pointing at temporary files such as `file:///tmp/...`, which disappear after a reboot. Obsidian Plus copies those images into your vault and fixes the links.
+Pasting from LibreOffice (and some other apps) leaves image links pointing at temporary files such as `file:///tmp/...`, which disappear after a reboot. Notes+ copies those images into your vault and fixes the links.
 
 ## Features
 
@@ -21,10 +21,10 @@ Desktop only. Requires Obsidian 1.4.0 or newer.
 
 ```sh
 cd /path/to/your/vault/.obsidian/plugins
-git clone https://github.com/craftpip/obsidian-plus.git
+git clone https://github.com/craftpip/obsidian-plus.git notes-plus
 ```
 
-Restart Obsidian, then turn on **Obsidian Plus** in Settings → Community plugins.
+Restart Obsidian, then turn on **Notes+** in Settings → Community plugins.
 
 ## Good to know
 
